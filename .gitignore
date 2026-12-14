@@ -2,4 +2,5 @@
 plan/
 reports/
 research_notes/
-*_2026_*.py
+*_2026-*.py
+*.swp
