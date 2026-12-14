@@ -1,0 +1,4 @@
+/tmp:
+cc-socks
+claude-501
+perfcount

@@ -1,0 +1,5 @@
+ls: /nonexistent: No such file or directory
+/tmp:
+cc-socks
+claude-501
+perfcount

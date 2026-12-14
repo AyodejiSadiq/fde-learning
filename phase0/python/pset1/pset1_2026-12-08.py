@@ -1,0 +1,88 @@
+def main():
+    
+    #HelloResult = input("What is the answer to the Great Question of Life, the Universe and Everything ?").strip().lower()
+    #Greeting = input("Greeting: ").lower()
+    #Filename = input("File name: ").lower().strip()
+    #interpret = input("Expression: ").split()
+    time = input("What time is it? ").strip()
+    meal(convert(time))
+    #print(deep(Result))
+    #print(bank (Greeting))
+    #print(extensions(Filename))
+    #print(interpreter(interpret))
+    
+def deep(Answer):
+
+    match Answer:
+        case "42" | "forty-two" | "forty two":
+            return "Yes"
+        case _:
+            return "No" 
+
+
+def bank(Answer):
+    if Answer.startswith("hello"):
+        return "$0"
+    
+    elif  Answer.startswith("h"):   
+        return "$20"
+
+    else:
+        return "$100"
+
+def extensions(file):
+          
+    if file.endswith(".gif"):
+        return ("image/gif")
+        
+    elif file.endswith(".jpg") or file.endswith(".jpeg"):
+        return ("image/jpeg")
+                
+    elif file.endswith(".png"):
+        return ("image/png")
+
+    elif file.endswith(".pdf"):
+        return ("application/pdf")
+
+    elif file.endswith(".txt"):
+        return ("text/plain")
+
+    elif file.endswith(".zip"):
+        return ("application/zip")
+
+    else:
+        return ("application/octet-stream")        
+
+def interpreter(interpret):
+
+    X = float(interpret[0])
+    Y = interpret[1] 
+    Z = float(interpret[2])
+
+    if Y == "+":
+        answer = float(X + Z)
+    elif Y == "-":
+        answer = float(X - Z)
+    elif Y == "*":
+        answer = float(X * Z)
+    elif Y == "/":
+        answer = float(X / Z)
+    else:
+        answer = "Unknown operator"
+
+    return answer
+
+def meal(time):
+
+    if 7 <= time <= 8:
+        print("breakfast time")
+    elif 12 <= time <= 13:
+        print("lunch time")
+    elif 18 <= time <= 19:
+        print("dinner time")
+
+def convert(time):
+    hours, minutes = time.split(":")
+    return int(hours) + int(minutes)/60
+
+main()
