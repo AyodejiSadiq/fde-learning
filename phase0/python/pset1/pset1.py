@@ -11,20 +11,20 @@ def main():
     #print(extensions(Filename))
     #print(interpreter(interpret))
     
-def deep(Answer):
+def deep(answer):
 
-    match Answer:
+    match answer:
         case "42" | "forty-two" | "forty two":
             return "Yes"
         case _:
             return "No" 
 
 
-def bank(Answer):
-    if Answer.startswith("hello"):
+def bank(answer):
+    if answer.startswith("hello"):
         return "$0"
     
-    elif  Answer.startswith("h"):   
+    elif  answer.startswith("h"):   
         return "$20"
 
     else:
