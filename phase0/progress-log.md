@@ -14,3 +14,4 @@
 2026-12-10: Algorithms #1 has_duplicates - seen list grows in loop, return True inside loop, return False AFTER loop, .strip() each name. Set = faster lookups. Felt hard; redo from memory next session
 2026-12-10: Redo of has_duplicates from memory - done. split turns one string into a list (without it the loop goes letter by letter). No return = None, not False
 2026-12-13: Missing Semester L5 git done. Quiz 4/5: commit = snapshot + message + link to previous (missed). add -> commit; status/log/diff; commit is local, push sends to origin (GitHub)
+2026-12-13: git init at job search  coding/, .gitignore (private folders, *_2026-*.py backups, *.swp), 2 commits. git rm --cached = untrack but keep file. | runs commands AT THE SAME TIME (caused index.lock), use && for 'then'. Next: gh auth login, push, sed cleanup with git diff
