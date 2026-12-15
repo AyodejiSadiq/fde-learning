@@ -15,3 +15,4 @@
 2026-12-10: Redo of has_duplicates from memory - done. split turns one string into a list (without it the loop goes letter by letter). No return = None, not False
 2026-12-13: Missing Semester L5 git done. Quiz 4/5: commit = snapshot + message + link to previous (missed). add -> commit; status/log/diff; commit is local, push sends to origin (GitHub)
 2026-12-13: git init at job search  coding/, .gitignore (private folders, *_2026-*.py backups, *.swp), 2 commits. git rm --cached = untrack but keep file. | runs commands AT THE SAME TIME (caused index.lock), use && for 'then'. Next: gh auth login, push, sed cleanup with git diff
+2026-12-14: GitHub live: github.com/AyodejiSadiq/fde-learning (gh auth login, brew link gh, remote add origin, push -u). sed cleanup: preview with plain sed, apply with -i '', grep first ('Yes' trap -> precise pattern 'Y '), grep -E "X|Y|Z", check with git diff. 5 commits

@@ -1,7 +1,7 @@
 def main():
     
     #result = input("What is the answer to the Great Question of Life, the Universe and Everything ?").strip().lower()
-    #greeting = input("greeting: ").lower()
+    #greeting = input("Greeting: ").lower()
     #filename = input("File name: ").lower().strip()
     #interpret = input("Expression: ").split()
     time = input("What time is it? ").strip()
