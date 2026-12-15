@@ -55,18 +55,18 @@ def extensions(file):
 
 def interpreter(interpret):
 
-    X = float(interpret[0])
-    Y = interpret[1] 
-    Z = float(interpret[2])
+    x = float(interpret[0])
+    y = interpret[1] 
+    z = float(interpret[2])
 
-    if Y == "+":
-        answer = float(X + Z)
-    elif Y == "-":
-        answer = float(X - Z)
-    elif Y == "*":
-        answer = float(X * Z)
-    elif Y == "/":
-        answer = float(X / Z)
+    if y == "+":
+        answer = float(x + z)
+    elif y == "-":
+        answer = float(x - z)
+    elif y == "*":
+        answer = float(x * z)
+    elif y == "/":
+        answer = float(x / z)
     else:
         answer = "Unknown operator"
 
