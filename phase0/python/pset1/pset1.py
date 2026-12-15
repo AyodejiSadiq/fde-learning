@@ -1,14 +1,14 @@
 def main():
     
-    #HelloResult = input("What is the answer to the Great Question of Life, the Universe and Everything ?").strip().lower()
-    #Greeting = input("Greeting: ").lower()
-    #Filename = input("File name: ").lower().strip()
+    #Helloresult = input("What is the answer to the Great Question of Life, the Universe and Everything ?").strip().lower()
+    #greeting = input("greeting: ").lower()
+    #filename = input("File name: ").lower().strip()
     #interpret = input("Expression: ").split()
     time = input("What time is it? ").strip()
     meal(convert(time))
-    #print(deep(Result))
-    #print(bank (Greeting))
-    #print(extensions(Filename))
+    #print(deep(result))
+    #print(bank (greeting))
+    #print(extensions(filename))
     #print(interpreter(interpret))
     
 def deep(answer):
