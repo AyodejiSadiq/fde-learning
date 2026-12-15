@@ -1,6 +1,6 @@
 def main():
     
-    #Helloresult = input("What is the answer to the Great Question of Life, the Universe and Everything ?").strip().lower()
+    #result = input("What is the answer to the Great Question of Life, the Universe and Everything ?").strip().lower()
     #greeting = input("greeting: ").lower()
     #filename = input("File name: ").lower().strip()
     #interpret = input("Expression: ").split()
