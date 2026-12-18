@@ -33,18 +33,18 @@ def main():
 
     company = input("Company: ").strip()
     role = input("Role: ").strip() 
-    salary = job_tracker("salary: ")
+    salary = get_salary("Salary: ")
     print(f"Logged: {role} at {company}, ${salary}")
 
 
 
-def job_tracker(prompt):
+def get_salary(prompt):
     while True:
         try:
             return int(input(prompt).strip())
         except ValueError:
             print("Salary must be a number")
-            pass
+            
        
 
 
