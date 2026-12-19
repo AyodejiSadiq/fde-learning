@@ -53,7 +53,7 @@ def collect_application():
         company = input("Company: ").strip()
         role = input("Role: ").strip() 
         salary = get_salary("Salary: ")
-        add_another = input("Add another? (y/n)" ).lower()
+        add_another = input("Add another? (y/n) ").lower()
         application = { "role" : role,  "company": company, "salary": salary, "date": datetime.date.today()}
         applications.append(application)
 
