@@ -51,18 +51,28 @@ def collect_application():
     applications = []
     while True:
         company = input("Company: ").strip()
-        role = input("Role: ").strip() 
+        role = input("Role: ").strip()
+
+        if has_duplicates(applications, company, role):
+            print(f"You already logged {role} at {company}")
+            continue
+
         salary = get_salary("Salary: ")
         add_another = input("Add another? (y/n) ").lower()
-        application = { "role" : role,  "company": company, "salary": salary, "date": datetime.date.today()}
+        application = {"role": role, "company": company, "salary": salary, "date": datetime.date.today()}
         applications.append(application)
 
         if add_another == "n":
             break
 
-    return applications  
-       
+    return applications
+  
 
+def has_duplicates(applications, company, role):
+    for application in applications:
+        if application["company"].lower() == company.lower() and application["role"].lower() == role.lower():
+            return True
+    return False
 
 
 main()
