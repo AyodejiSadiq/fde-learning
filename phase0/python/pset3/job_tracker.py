@@ -27,14 +27,15 @@ Project: job_tracker.py, v1
 
 
 '''
-
+import datetime
 
 def main():
 
-    company = input("Company: ").strip()
-    role = input("Role: ").strip() 
-    salary = get_salary("Salary: ")
-    print(f"Logged: {role} at {company}, ${salary}")
+
+    applications = collect_application()
+
+    for application in applications:
+        print(f"Logged: {application["role"]} at {application["company"]}, ${application["salary"]} on {application["date"]}")
 
 
 
@@ -44,7 +45,22 @@ def get_salary(prompt):
             return int(input(prompt).strip())
         except ValueError:
             print("Salary must be a number")
-            
+
+
+def collect_application():
+    applications = []
+    while True:
+        company = input("Company: ").strip()
+        role = input("Role: ").strip() 
+        salary = get_salary("Salary: ")
+        add_another = input("Add another? (y/n)" ).lower()
+        application = { "role" : role,  "company": company, "salary": salary, "date": datetime.date.today()}
+        applications.append(application)
+
+        if add_another == "n":
+            break
+
+    return applications  
        
 
 
