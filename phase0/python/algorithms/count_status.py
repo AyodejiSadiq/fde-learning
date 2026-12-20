@@ -18,3 +18,4 @@ def count_by_status_fast(statuses):
         else:
             counts[status] = 1
     return counts
+main()
