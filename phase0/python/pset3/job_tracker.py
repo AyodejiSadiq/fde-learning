@@ -75,6 +75,5 @@ def has_duplicates(applications, company, role):
     return False
 
 
-main()
-
-    
+if __name__ == "__main__":
+    main()

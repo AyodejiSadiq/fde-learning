@@ -4,3 +4,5 @@ reports/
 research_notes/
 *_2026-*.py
 *.swp
+interview/
+__pycache__/
