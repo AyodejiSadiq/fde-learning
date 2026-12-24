@@ -27,16 +27,23 @@ Project: job_tracker.py, v1
 
 
 '''
+
+import csv
 import datetime
+import os
+
+SAVE_FILE = "applications.csv"
+FIELDS = ["company", "role", "salary", "date"]
+
 
 def main():
+    applications = load_applications(SAVE_FILE)
+    print(f"Loaded {len(applications)} saved applications")
 
-
-    applications = collect_application()
+    collect_application(applications)
 
     for application in applications:
-        print(f"Logged: {application["role"]} at {application["company"]}, ${application["salary"]} on {application["date"]}")
-
+        print(f"Logged: {application['role']} at {application['company']}, ${application['salary']} on {application['date']}")
 
 
 def get_salary(prompt):
@@ -47,8 +54,7 @@ def get_salary(prompt):
             print("Salary must be a number")
 
 
-def collect_application():
-    applications = []
+def collect_application(applications):
     while True:
         company = input("Company: ").strip()
         role = input("Role: ").strip()
@@ -59,20 +65,40 @@ def collect_application():
 
         salary = get_salary("Salary: ")
         add_another = input("Add another? (y/n) ").lower()
-        application = {"role": role, "company": company, "salary": salary, "date": datetime.date.today()}
+        application = {"company": company, "role": role, "salary": salary, "date": datetime.date.today()}
         applications.append(application)
+        save_application(SAVE_FILE, application)
 
         if add_another == "n":
             break
 
-    return applications
-  
 
 def has_duplicates(applications, company, role):
     for application in applications:
         if application["company"].lower() == company.lower() and application["role"].lower() == role.lower():
             return True
     return False
+
+
+def load_applications(filename):
+    if not os.path.exists(filename):
+        return []
+    applications = []
+    with open(filename) as file:
+        reader = csv.DictReader(file)
+        for row in reader:
+            row["salary"] = int(row["salary"])
+            applications.append(row)
+    return applications
+
+
+def save_application(filename, application):
+    is_new_file = not os.path.exists(filename)
+    with open(filename, "a", newline="") as file:
+        writer = csv.DictWriter(file, fieldnames=FIELDS)
+        if is_new_file:
+            writer.writeheader()
+        writer.writerow(application)
 
 
 if __name__ == "__main__":

@@ -6,3 +6,4 @@ research_notes/
 *.swp
 interview/
 __pycache__/
+phase0/python/pset3/applications.csv
